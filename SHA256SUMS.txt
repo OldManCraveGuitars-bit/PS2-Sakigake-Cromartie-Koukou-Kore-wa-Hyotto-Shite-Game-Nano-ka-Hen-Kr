@@ -1,0 +1,5 @@
+3d7b15e05d62d083273c1df082a80e35bda3c4a70702f0e3a9ec25595f20389c  Cromartie-Kr-Patcher-v1.1.exe
+62ca0f25d72bab876b5158371b5663755c3736605077466130d8b655098f605e  Cromartie-KR.cue
+d87fa99a35b8681bfad7d0aa4c03c9e02b5596977edf28b56d79735efbb85abe  Cromartie-KR.bin
+b38b81845da843b667099fd79d2754fc282f8dbda9f67739f3e1d73b8cb912ec  SLPM_624.17.Cromartie_KR.iso
+1cb502aa62faa0572cd77d4626544fdce1a1fffeafe0b144ee3c4a3d1aae812e  Sakigake!! Cromartie Koukou - Kore wa Hyotto Shite Game Nano ka! Hen (Japan).bin

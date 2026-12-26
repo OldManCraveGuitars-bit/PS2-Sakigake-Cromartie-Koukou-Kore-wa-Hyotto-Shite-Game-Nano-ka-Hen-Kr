@@ -1,0 +1,12 @@
+/dist/
+*.bin
+*.iso
+*.cue
+*.xdelta
+*.ps2
+*.p2s
+*.exe
+*.zip
+*.log
+*.pdb
+.vs/
