@@ -6,7 +6,7 @@
 
 **PlayStation 2 일본판 · SLPM-62417 · 한글화 기타 깎는 노인**
 
-[**Windows용 한글 패처 v1.1 다운로드**](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/download/v1.1/Cromartie-Kr-Patcher-v1.1.exe)　·　[릴리스](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/tag/v1.1)　·　[SHA-256 목록](SHA256SUMS.txt)
+[**Windows용 한글 패처 v1.1 다운로드**](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/download/v1.1/Cromartie-Kr-Patcher-v1.1.exe)　·　[릴리스](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/tag/v1.1)　·　[게임 스크린샷](#게임-스크린샷)　·　[SHA-256 목록](SHA256SUMS.txt)
 
 《魁!!クロマティ高校 ～これはひょっとしてゲームなのか!? 編～》에서 카미야마와 친구들이 자신들의 게임을 만드는 과정을 한국어로 즐길 수 있습니다. 대화에 끼어드는 타이밍과 선택에 따라 이야기가 달라집니다.
 
@@ -52,6 +52,43 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "D:\PS2\SLPM_624.17.Cromartie_KR.iso
 - **타이틀에서 START를 누르면 시작 메뉴가 열립니다.** 본편 대사 도중 START를 누르면 아래처럼 일시 정지 메뉴가 나타납니다. 좌우로 고르고 ○로 결정하세요. ×나 START를 누르면 대사를 이어 갑니다. 타이틀로 돌아가면 저장하지 않은 진행은 사라집니다.
 
 ![본편 일시 정지 메뉴](docs/pause.png)
+
+## 게임 스크린샷
+
+한글 패치 작업 중 PCSX2에서 캡처한 화면입니다. 이미지를 누르면 원본 크기로 볼 수 있습니다.
+
+### 본편과 메뉴
+
+| 교실에서 대화 상대 선택 | 게임 제작 루트와 분기표 |
+| :---: | :---: |
+| [![교실에서 대화 상대 선택](docs/screenshots/dialogue.png)](docs/screenshots/dialogue.png) | [![게임 제작 루트와 분기표](docs/screenshots/route.png)](docs/screenshots/route.png) |
+
+| 메모리 카드 불러오기 | 게임 라이브러리에서 미니게임 선택 |
+| :---: | :---: |
+| [![메모리 카드 불러오기](docs/screenshots/memory-card.png)](docs/screenshots/memory-card.png) | [![게임 라이브러리에서 미니게임 선택](docs/screenshots/library.png)](docs/screenshots/library.png) |
+
+### 미니게임
+
+| 8비트 액션 미니게임 | 휴대용 게임기풍 야구 미니게임 |
+| :---: | :---: |
+| [![8비트 액션 미니게임](docs/screenshots/brawl.png)](docs/screenshots/brawl.png) | [![휴대용 게임기풍 야구 미니게임](docs/screenshots/bunt.png)](docs/screenshots/bunt.png) |
+
+| 학교 복도 탐색 | 시간제한 퍼즐 |
+| :---: | :---: |
+| [![학교 복도 탐색](docs/screenshots/maze.png)](docs/screenshots/maze.png) | [![시간제한 퍼즐](docs/screenshots/puzzle.png)](docs/screenshots/puzzle.png) |
+
+| 매점에서 주문하기 | 매점 심부름 성공 |
+| :---: | :---: |
+| [![매점에서 주문하기](docs/screenshots/shop.png)](docs/screenshots/shop.png) | [![매점 심부름 성공](docs/screenshots/mission.png)](docs/screenshots/mission.png) |
+
+<details>
+<summary>엔딩 화면 2장 펼쳐 보기</summary>
+
+| 한글화 크레딧 | 엔딩 인사 |
+| :---: | :---: |
+| [![한글화 크레딧](docs/screenshots/credits.png)](docs/screenshots/credits.png) | [![엔딩 인사](docs/screenshots/thanks.png)](docs/screenshots/thanks.png) |
+
+</details>
 
 ## 확인 범위
 
